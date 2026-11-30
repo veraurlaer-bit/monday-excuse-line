@@ -5,7 +5,8 @@ LINE = "Can't work today: I dreamed in production all weekend and woke up deprec
 
 def main():
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as fh:
+    path = "/output/entry.txt"
+    with open(path, "w", encoding="utf-8") as fh:
         fh.write(LINE)
 
 
